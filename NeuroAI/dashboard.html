@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>NeuroAI Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css"/>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h1>NeuroAI</h1>
+        </div>
+
+        <div class="menu">
+
+            <a href="#" class="active">
+                <i class="fa-solid fa-robot"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-chart-simple"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-code"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-gear"></i>
+            </a>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div class="search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text" placeholder="Search AI tools...">
+
+            </div>
+
+            <div class="top-icons">
+
+                <button>
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+
+                <img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+            </div>
+
+        </div>
+
+        <!-- HERO -->
+
+        <div class="hero-section">
+
+            <div class="hero-content">
+
+                <h1>AI Chatbot</h1>
+
+                <p>
+                    Ask anything about your data and analytics
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- AI ORB -->
+
+        <div class="orb-container">
+
+            <div class="orb"></div>
+
+        </div>
+
+        <!-- CHAT -->
+
+        <div class="chat-wrapper">
+
+            <div class="chat-box" id="chatBox">
+
+                <div class="message ai-message">
+                    Welcome to NeuroAI Assistant 🚀
+                </div>
+
+            </div>
+
+            <div class="input-area">
+
+                <button>
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+
+                <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask anything..."
+                >
+
+                <button>
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+
+                <button id="sendBtn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

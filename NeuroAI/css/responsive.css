@@ -1,0 +1,58 @@
+@media(max-width:992px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:50px;
+    }
+
+    .hero-stats{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .nav-links,
+    .nav-buttons{
+        display:none;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .sidebar{
+        position:fixed;
+        left:-100%;
+        height:100%;
+        z-index:1000;
+    }
+
+    .sidebar.active{
+        left:0;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .auth-card{
+        width:90%;
+        padding:30px;
+    }
+
+    .chat-input-area{
+        flex-wrap:wrap;
+    }
+
+}

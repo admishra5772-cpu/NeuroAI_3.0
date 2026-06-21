@@ -1,0 +1,1168 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#050816;
+
+    color:white;
+
+    overflow:hidden;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+    display:flex;
+    height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+    width:95px;
+
+    background:rgba(255,255,255,0.04);
+
+    border-right:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(25px);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    padding:25px 0;
+
+    position:relative;
+}
+
+.logo h1{
+
+    font-size:22px;
+
+    background:linear-gradient(45deg,#7c3aed,#06b6d4);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    margin-bottom:50px;
+}
+
+.menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.menu a{
+
+    width:55px;
+    height:55px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:rgba(255,255,255,0.04);
+
+    transition:0.4s;
+
+    font-size:18px;
+}
+
+.menu a:hover,
+.menu .active{
+
+    background:linear-gradient(45deg,#7c3aed,#06b6d4);
+
+    box-shadow:
+            0 0 20px rgba(124,58,237,0.4);
+
+    transform:translateY(-4px);
+}
+
+/* MAIN */
+
+.main{
+
+    flex:1;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+            linear-gradient(
+                    rgba(5,8,22,0.85),
+                    rgba(5,8,22,0.9)
+            ),
+
+            url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    padding:25px 40px;
+}
+
+/* BLUR LIGHTS */
+
+.main::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:400px;
+    height:400px;
+
+    background:#7c3aed;
+
+    border-radius:50%;
+
+    filter:blur(180px);
+
+    opacity:0.2;
+
+    top:20%;
+
+    left:25%;
+}
+
+.main::after{
+
+    content:'';
+
+    position:absolute;
+
+    width:350px;
+    height:350px;
+
+    background:#06b6d4;
+
+    border-radius:50%;
+
+    filter:blur(180px);
+
+    opacity:0.15;
+
+    right:-100px;
+
+    bottom:-100px;
+}
+
+/* TOPBAR */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    position:relative;
+
+    z-index:10;
+}
+
+.search{
+
+    width:420px;
+
+    height:55px;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 20px;
+
+    backdrop-filter:blur(20px);
+}
+
+.search i{
+    color:#888;
+}
+
+.search input{
+
+    flex:1;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    margin-left:15px;
+
+    font-size:15px;
+}
+
+.top-icons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+}
+
+.top-icons button{
+
+    width:50px;
+    height:50px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.05);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+}
+
+.top-icons img{
+
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+
+    border:2px solid #06b6d4;
+}
+
+/* HERO */
+
+.hero-section{
+
+    margin-top:35px;
+
+    position:relative;
+
+    z-index:10;
+}
+
+.hero-section h1{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+}
+
+.hero-section p{
+    color:#bbb;
+}
+
+/* ORB */
+
+.orb-container{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    z-index:1;
+}
+
+.orb{
+
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+
+    background:
+            radial-gradient(circle,
+            #7c3aed,
+            #4c1d95);
+
+    box-shadow:
+            0 0 60px #7c3aed,
+            0 0 120px rgba(124,58,237,0.5);
+
+    animation:float 4s ease-in-out infinite;
+}
+
+/* CHAT */
+
+.chat-wrapper{
+
+    position:absolute;
+
+    bottom:40px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:65%;
+
+    z-index:10;
+}
+
+.chat-box{
+
+    height:220px;
+
+    overflow-y:auto;
+
+    margin-bottom:20px;
+
+    padding:20px;
+}
+
+.message{
+
+    max-width:70%;
+
+    padding:16px 22px;
+
+    border-radius:18px;
+
+    margin-bottom:15px;
+
+    line-height:1.6;
+
+    animation:fadeUp .4s ease;
+}
+
+.ai-message{
+
+    background:
+            linear-gradient(
+                    45deg,
+                    rgba(124,58,237,0.3),
+                    rgba(50,50,80,0.4)
+            );
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(20px);
+}
+
+.user-message{
+
+    margin-left:auto;
+
+    background:
+            linear-gradient(
+                    45deg,
+                    rgba(6,182,212,0.3),
+                    rgba(0,100,255,0.3)
+            );
+
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+/* INPUT */
+
+.input-area{
+
+    height:75px;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:24px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:0 18px;
+
+    backdrop-filter:blur(20px);
+}
+
+.input-area input{
+
+    flex:1;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    font-size:16px;
+}
+
+.input-area input::placeholder{
+    color:#999;
+}
+
+.input-area button{
+
+    width:50px;
+    height:50px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:rgba(255,255,255,0.05);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.input-area button:hover{
+
+    background:linear-gradient(45deg,#7c3aed,#06b6d4);
+
+    transform:scale(1.08);
+}
+
+/* ANIMATIONS */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+/* =========================================
+   RESPONSIVE + PREMIUM ANIMATIONS UPGRADE
+   ADD THIS AT THE BOTTOM OF dashboard.css
+========================================= */
+
+
+/* GOOGLE FONT IMPROVEMENT */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap');
+
+body{
+    font-family:'Space Grotesk',sans-serif;
+}
+
+
+/* =========================================
+   SMOOTH GLOBAL ANIMATION
+========================================= */
+
+*{
+    scroll-behavior:smooth;
+}
+
+button,
+input,
+a{
+    transition:all .35s ease;
+}
+
+
+/* =========================================
+   PREMIUM GLASS EFFECT
+========================================= */
+
+.chat-box,
+.input-area,
+.search,
+.top-icons button,
+.menu a{
+    box-shadow:
+            0 8px 32px rgba(0,0,0,0.35);
+}
+
+
+/* =========================================
+   FLOATING PARTICLES BACKGROUND
+========================================= */
+
+.main::before{
+    animation:moveBlob1 12s infinite alternate ease-in-out;
+}
+
+.main::after{
+    animation:moveBlob2 15s infinite alternate ease-in-out;
+}
+
+@keyframes moveBlob1{
+
+    0%{
+        transform:translate(0,0);
+    }
+
+    100%{
+        transform:translate(80px,-60px);
+    }
+
+}
+
+@keyframes moveBlob2{
+
+    0%{
+        transform:translate(0,0);
+    }
+
+    100%{
+        transform:translate(-70px,60px);
+    }
+
+}
+
+
+/* =========================================
+   SIDEBAR HOVER GLOW
+========================================= */
+
+.menu a{
+
+    position:relative;
+    overflow:hidden;
+}
+
+.menu a::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:120%;
+    height:120%;
+
+    background:
+            linear-gradient(
+                    45deg,
+                    transparent,
+                    rgba(255,255,255,0.2),
+                    transparent
+            );
+
+    transform:rotate(45deg) translateX(-180px);
+
+    transition:0.8s;
+}
+
+.menu a:hover::before{
+
+    transform:rotate(45deg) translateX(180px);
+}
+
+
+/* =========================================
+   HERO TITLE ANIMATION
+========================================= */
+
+.hero-section h1{
+
+    font-size:58px;
+
+    font-weight:700;
+
+    line-height:1.1;
+
+    background:
+            linear-gradient(
+                    90deg,
+                    #ffffff,
+                    #7c3aed,
+                    #06b6d4
+            );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:fadeSlide 1.2s ease;
+}
+
+.hero-section p{
+
+    font-size:18px;
+
+    letter-spacing:0.5px;
+
+    margin-top:15px;
+
+    color:#cbd5e1;
+
+    animation:fadeSlide 1.5s ease;
+}
+
+@keyframes fadeSlide{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   ORB IMPROVEMENT
+========================================= */
+
+.orb{
+
+    position:relative;
+
+    animation:
+            float 4s ease-in-out infinite,
+            pulse 3s infinite;
+}
+
+.orb::before{
+
+    content:'';
+
+    position:absolute;
+
+    inset:-15px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(255,255,255,0.15);
+
+    animation:spin 10s linear infinite;
+}
+
+@keyframes spin{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+        box-shadow:
+                0 0 60px #7c3aed,
+                0 0 120px rgba(124,58,237,0.5);
+    }
+
+    50%{
+        box-shadow:
+                0 0 80px #06b6d4,
+                0 0 160px rgba(6,182,212,0.6);
+    }
+
+    100%{
+        box-shadow:
+                0 0 60px #7c3aed,
+                0 0 120px rgba(124,58,237,0.5);
+    }
+
+}
+
+
+/* =========================================
+   PREMIUM CHAT AREA
+========================================= */
+
+.chat-box{
+
+    scrollbar-width:none;
+}
+
+.chat-box::-webkit-scrollbar{
+    display:none;
+}
+
+.message{
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+            0 4px 25px rgba(0,0,0,0.25);
+}
+
+
+/* AI MESSAGE GLOW */
+
+.ai-message{
+
+    position:relative;
+}
+
+.ai-message::before{
+
+    content:'';
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    background:
+            linear-gradient(
+                    45deg,
+                    rgba(124,58,237,0.15),
+                    rgba(6,182,212,0.08)
+            );
+
+    z-index:-1;
+}
+
+
+/* USER MESSAGE */
+
+.user-message{
+
+    color:#fff;
+}
+
+
+/* =========================================
+   INPUT AREA PREMIUM
+========================================= */
+
+.input-area{
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.input-area::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:150px;
+    height:150px;
+
+    background:
+            radial-gradient(
+                    circle,
+                    rgba(124,58,237,0.25),
+                    transparent
+            );
+
+    top:-60px;
+    left:-40px;
+}
+
+
+/* INPUT */
+
+.input-area input{
+
+    font-size:17px;
+    font-weight:500;
+}
+
+
+/* SEND BUTTON */
+
+#sendBtn{
+
+    background:
+            linear-gradient(
+                    45deg,
+                    #7c3aed,
+                    #06b6d4
+            );
+
+    box-shadow:
+            0 0 25px rgba(124,58,237,0.45);
+}
+
+#sendBtn:hover{
+
+    transform:scale(1.12) rotate(8deg);
+}
+
+
+/* =========================================
+   TYPING ANIMATION
+========================================= */
+
+.typing{
+
+    display:flex;
+    gap:6px;
+    padding:10px 5px;
+}
+
+.typing span{
+
+    width:10px;
+    height:10px;
+
+    background:#aaa;
+
+    border-radius:50%;
+
+    animation:bounce 1.4s infinite ease-in-out;
+}
+
+.typing span:nth-child(2){
+    animation-delay:0.2s;
+}
+
+.typing span:nth-child(3){
+    animation-delay:0.4s;
+}
+
+@keyframes bounce{
+
+    0%,80%,100%{
+        transform:scale(0);
+    }
+
+    40%{
+        transform:scale(1);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media(max-width:1200px){
+
+    .chat-wrapper{
+        width:80%;
+    }
+
+    .hero-section h1{
+        font-size:48px;
+    }
+
+}
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        width:80px;
+    }
+
+    .search{
+
+        width:300px;
+    }
+
+    .hero-section h1{
+
+        font-size:40px;
+    }
+
+    .chat-wrapper{
+
+        width:88%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    body{
+        overflow:auto;
+    }
+
+    .dashboard{
+        flex-direction:column;
+    }
+
+    .sidebar{
+
+        width:100%;
+        height:80px;
+
+        flex-direction:row;
+
+        justify-content:space-between;
+
+        padding:0 20px;
+    }
+
+    .menu{
+
+        flex-direction:row;
+    }
+
+    .main{
+
+        padding:20px;
+    }
+
+    .topbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        align-items:flex-start;
+    }
+
+    .search{
+
+        width:100%;
+    }
+
+    .hero-section{
+
+        margin-top:25px;
+    }
+
+    .hero-section h1{
+
+        font-size:34px;
+    }
+
+    .orb{
+
+        width:90px;
+        height:90px;
+    }
+
+    .chat-wrapper{
+
+        position:relative;
+
+        width:100%;
+
+        left:auto;
+        bottom:auto;
+
+        transform:none;
+
+        margin-top:180px;
+    }
+
+    .chat-box{
+
+        height:320px;
+    }
+
+    .message{
+
+        max-width:90%;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero-section h1{
+
+        font-size:28px;
+    }
+
+    .hero-section p{
+
+        font-size:15px;
+    }
+
+    .input-area{
+
+        gap:8px;
+        padding:0 10px;
+    }
+
+    .input-area button{
+
+        width:42px;
+        height:42px;
+
+        font-size:15px;
+    }
+
+    .input-area input{
+         margin-top: 45px;
+        font-size:14px;
+    }
+     #userInput{
+        margin-top: 134px;
+    }
+
+}
+
+
+
+/* =========================================
+   STREAMING CHAT EFFECT
+========================================= */
+
+.streaming{
+
+    border-right:2px solid #06b6d4;
+
+    animation:blink .8s infinite;
+}
+
+@keyframes blink{
+
+    0%{
+        border-color:transparent;
+    }
+
+    50%{
+        border-color:#06b6d4;
+    }
+
+    100%{
+        border-color:transparent;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   FIX MOBILE CHAT INPUT ISSUE
+========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-y: auto;   /* IMPORTANT FIX */
+    }
+
+    .main {
+        min-height: 100vh;
+        height: auto;
+        padding-bottom: 140px; /* space for input */
+    }
+
+    .chat-wrapper {
+        position: fixed;
+        bottom: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 95%;
+        z-index: 999;
+    }
+
+    .chat-box {
+        height: 280px;
+        margin-bottom: 10px;
+    }
+
+  .input-area {
+    height: 75px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 18px;
+    backdrop-filter: blur(20px);
+}
+}
+
+@media (max-width: 480px) {
+
+    .chat-wrapper {
+        width: 96%;
+        bottom: 10px;
+    }
+
+    .chat-box {
+        height: 240px;
+    }
+
+    .input-area {
+        height: 55px;
+    }
+
+    .input-area input {
+        margin-top: 0 !important;  /* REMOVE BUG SHIFT */
+    }
+
+    #userInput {
+        margin-top: 0 !important;   /* REMOVE EXTRA PUSH */
+    }
+}
+
+
+
